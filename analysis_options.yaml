@@ -1,0 +1,18 @@
+include: package:flutter_lints/flutter.yaml
+
+# Konfigurasi linter Kasir by MarchDev.
+#
+# - Disable beberapa rule stylistic yang konflik dengan gaya project
+#   (private field constructor explicit body lebih jelas dari `this._x`).
+linter:
+  rules:
+    # Mengizinkan `: _dao = dao` ketimbang dipaksa `this._dao`
+    prefer_initializing_formals: false
+
+analyzer:
+  errors:
+    # Treat unused import sebagai error supaya tidak menumpuk
+    unused_import: error
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"

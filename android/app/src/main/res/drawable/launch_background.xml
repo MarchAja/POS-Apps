@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash native sebelum Flutter engine ter-load -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background color sama dengan SplashPage Flutter agar tidak flicker -->
+    <item android:drawable="@color/launchBackground" />
+</layer-list>
